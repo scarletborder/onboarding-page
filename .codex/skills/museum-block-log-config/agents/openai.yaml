@@ -1,0 +1,4 @@
+interface:
+  display_name: "Museum Block Log Config"
+  short_description: "Configure blocks and museum logs for this repo"
+  default_prompt: "Use $museum-block-log-config to add or edit blocksConfig and museumLogs in this repository."
